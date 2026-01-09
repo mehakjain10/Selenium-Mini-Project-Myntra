@@ -1,0 +1,11 @@
+class BagPageLocators:
+    item_added = 'xpath', '//span[text()="1/1 ITEMS SELECTED"]'
+    pincode_btn = 'xpath', '//div[text()="ENTER PIN CODE"]'
+    enter_pin = 'id', 'pincode'
+    check_pin = 'xpath', '//div[text()="CHECK"]'
+    coupon_btn = 'xpath', '//div[text()="APPLY"]'
+    enter_coupon = 'id', 'coupon-input-field'
+    check_coupon = 'xpath', '//div[text()="CHECK"]'
+    select_coupon = 'xpath', f'//span[text()="MYNTRASAVE"]'
+    apply_coupon = 'xpath', '//div[text()="APPLY"]'
+    place_order = 'xpath', '//div[text()="PLACE ORDER"]'
